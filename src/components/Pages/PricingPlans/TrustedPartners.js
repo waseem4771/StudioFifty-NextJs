@@ -109,7 +109,7 @@
 
 
 
-//lfs
+//lfs issues
 //this file 
 // components/TrustedPartners.js
 
