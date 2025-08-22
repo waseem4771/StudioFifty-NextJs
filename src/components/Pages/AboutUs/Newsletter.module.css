@@ -1,0 +1,51 @@
+/* "TRENDS" text ko style karne ke liye */
+.trendsText {
+    color: #6b7280; /* Tailwind ka gray-500 */
+  }
+  
+  /* Form container ko relative banaya hai taaki button ko position kar sakein */
+  .formContainer {
+    position: relative;
+    width: 100%;
+    max-width: 400px; /* Input ki max chaudai */
+  }
+  
+  /* Email input field ka style */
+  .emailInput {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #ffffff; /* Safed neeche ki line */
+    color: #ffffff;
+    padding: 0.5rem 2.5rem 0.5rem 0; /* Right se padding taaki text arrow ke neeche na jaaye */
+    font-size: 1.125rem; /* text-lg */
+    outline: none; /* Focus par aane wali outline ko hataya */
+    transition: border-color 0.3s ease;
+  }
+  
+  /* Input ke placeholder ka rang */
+  .emailInput::placeholder {
+    color: #d1d5db; /* Tailwind ka gray-300 */
+    opacity: 1;
+  }
+  
+  .emailInput:focus {
+    border-bottom-color: #6b7280; /* Focus par line ka rang badal jaayega */
+  }
+  
+  /* Submit button ka style */
+  .submitButton {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .submitButton:hover {
+    transform: translateY(-50%) translateX(5px); /* Hover par thoda sa right move karega */
+  }

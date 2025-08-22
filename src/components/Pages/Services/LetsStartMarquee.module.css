@@ -1,0 +1,21 @@
+/* components/LetsStartMarquee.module.css */
+
+@keyframes scrollX {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+  
+  .animateScroll {
+    display: flex;
+    /* === Speed ko yahan se change kiya hai (40s se 20s) === */
+    animation: scrollX 20s linear infinite; 
+  }
+  
+  .textStroke {
+    -webkit-text-stroke: 2px black;
+    color: transparent;
+  }

@@ -1,0 +1,16 @@
+/* components/CreativeWork.module.css */
+
+.textClassic {
+    color: #cccccc;
+}
+
+.filterButtonActive {
+    border: 1.5px solid #1f2937;
+    color: #1f2937;
+    background-color: transparent;
+}
+
+/* 
+  .textOutlined aur .textMasonry classes ko hata diya gaya hai 
+  kyunki woh ab istemaal nahi ho rahe.
+*/

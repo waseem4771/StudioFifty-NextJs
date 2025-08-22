@@ -1,0 +1,98 @@
+/* components/Pricing.module.css */
+
+@keyframes marquee {
+  from {
+    transform: translateX(80%);
+  }
+  to {
+    transform: translateX(-80%);
+  }
+}
+
+.pricingCard {
+    position: relative;
+    transition: transform 0.3s ease;
+  }
+  
+.popularCard {
+    transform: translateY(-0.25rem);
+  }
+  
+.cardWrapper {
+    position: relative;
+    filter: drop-shadow(0 10px 8px rgb(0 0 0 / 0.04)) drop-shadow(0 4px 3px rgb(0 0 0 / 0.1));
+  }
+  
+.planPill {
+    position: absolute;
+    top: -1rem; 
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #f3f4f6;
+    color: black;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    z-index: 20;
+  }
+  
+.popularPill {
+    border: 2px solid black;
+  }
+  
+.topSection {
+    background-color: white;
+    padding: 3.5rem 2.5rem; 
+    border-radius: 10px; /* Halka radius */
+  }
+  
+.bottomSection {
+    background-color: black;
+    padding: 2.5rem 2rem; 
+    text-align: center;
+    border-bottom-left-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+    position: relative; 
+    overflow: hidden; 
+  }
+  
+.orderButton {
+    position: absolute;
+    top: 79%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 4rem; 
+    height: 4rem; 
+    background-color: black;
+    color: white;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    /* === CHANGE === */
+    /* Transition ko update kiya hai taaki color change smooth ho */
+    transition: all 0.3s ease;
+  }
+  
+/* === CHANGE === */
+/* Purana hover rule hata kar naya add kiya hai */
+.orderButton:hover {
+    background-color: white; /* Background white hoga */
+    color: black; /* Arrow black hoga */
+    transform: translate(-50%, -50%) scale(1.1); /* Thora sa bara bhi hoga */
+  }
+  
+.popularText {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 0;
+    right: 0;
+    font-size: 5rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.1);
+    user-select: none;
+    z-index: 0;
+    white-space: nowrap;
+    animation: marquee 6s linear infinite;
+  }

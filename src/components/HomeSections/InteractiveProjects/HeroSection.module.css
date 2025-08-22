@@ -1,0 +1,27 @@
+/* Ye har background image layer ke liye base style hai */
+.backgroundImage {
+    position: absolute;
+    inset: 0; /* Ye parent container ko poora cover kar lega */
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    
+    /* Shuru mein saari images gayab (invisible) rahengi */
+    opacity: 0;
+    
+    /* Ek halka sa zoom-out effect shuru mein */
+    transform: scale(1.1); 
+    
+    /* Animation ki speed aur style yahan se control hogi (0.5 seconds) */
+    transition: opacity 500ms ease-in-out, transform 500ms ease-in-out;
+  }
+  
+  /* Jab kisi image ko 'active' class milegi, to ye style lagega */
+  .backgroundImage.active {
+    /* Image poori tarah dikhne lagegi */
+    opacity: 1;
+    
+    /* Image wapas normal size pe aa jayegi (zoom-in effect banega) */
+    transform: scale(1); 
+  }

@@ -1,0 +1,31 @@
+/* components/Skills.module.css */
+
+/* Base class jo text ko transparent karti hai aur stroke ki motai set karti hai */
+.textStroke {
+    color: transparent;
+    -webkit-text-stroke-width: 2px;
+  }
+  
+  /* Black background wale cards ke liye (halka white stroke) */
+  .strokeOnBlack {
+    -webkit-text-stroke-color: #9ca3af; /* Tailwind's gray-400 */
+  }
+  
+  /* White background wale cards ke liye (halka black/grey stroke) */
+  .strokeOnWhite {
+    -webkit-text-stroke-color: #d1d5db; /* Tailwind's gray-300 */
+  }
+  
+  
+  /* Neeche waale logos ke container ka style (Updated Color) */
+  .logoContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #4b5563; /* Tailwind's gray-600 (Tez/darker) */
+      transition: color 0.3s ease;
+  }
+  
+  .logoContainer:hover {
+      color: #000000; /* Hover par kaala rang */
+  }

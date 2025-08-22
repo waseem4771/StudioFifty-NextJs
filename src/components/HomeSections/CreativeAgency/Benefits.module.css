@@ -1,0 +1,16 @@
+/* Benefits.module.css */
+
+/* Yeh class "OUR KEY" text ko black outline degi */
+.textStrokeBlack {
+    -webkit-text-stroke: 1px black;
+    color: transparent;
+  }
+  
+  /* 
+    Yeh class "BENEFITS" text par white shadow effect degi 
+    jo usse thoda 3D look dega, bilkul image jaisa.
+  */
+  .benefitsTextEffect {
+    color: black;
+    text-shadow: 3px 3px 0px #FFFFFF; /* Hard white shadow */
+  }

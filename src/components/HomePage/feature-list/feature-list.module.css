@@ -1,0 +1,17 @@
+/* Outline-only numbers like in the reference */
+.outlineNum {
+    color: transparent;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #111111;
+    /* Fallback for browsers without text-stroke */
+    text-shadow:
+      1px 0 0 #111111,
+      -1px 0 0 #111111,
+      0 1px 0 #111111,
+      0 -1px 0 #111111,
+      1px 1px 0 #111111,
+      -1px -1px 0 #111111,
+      1px -1px 0 #111111,
+      -1px 1px 0 #111111;
+  }
+  

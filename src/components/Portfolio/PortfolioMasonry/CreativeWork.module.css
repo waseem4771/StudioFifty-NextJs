@@ -1,0 +1,26 @@
+/* components/CreativeWork.module.css */
+
+.textClassic {
+    color: #cccccc;
+}
+
+.filterButtonActive {
+    border: 1.5px solid #1f2937;
+    color: #1f2937;
+    background-color: transparent;
+}
+
+
+
+/* components/CreativeWork.module.css */
+
+.textOutlined {
+    /* Yeh text ko sirf outline dega aur andar se transparent rakhega */
+    -webkit-text-stroke: 1px #1f2937; /* Outline ki motai aur rang */
+    color: transparent;
+  }
+  
+  .textMasonry {
+      /* "MASONRY" text ke liye halka gray rang */
+      color: #a0aec0; 
+  }

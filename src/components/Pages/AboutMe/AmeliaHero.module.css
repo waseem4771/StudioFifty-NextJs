@@ -1,0 +1,8 @@
+/* "AMELIA GIBSON," jaise text ke liye stroke effect */
+.textStroke {
+    color: transparent; /* Text ko andar se transparent banata hai */
+    -webkit-text-stroke-width: 2px; /* Stroke ki motai (for Chrome/Safari) */
+    -webkit-text-stroke-color: black; /* Stroke ka rang */
+    text-stroke-width: 2px; /* Standard property */
+    text-stroke-color: black; /* Standard property */
+  }

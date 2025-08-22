@@ -1,0 +1,23 @@
+/* Yeh class "STUDIO" text ko black outline degi aur andar se khali rakhegi */
+.textStroke {
+    -webkit-text-stroke: 1px #000; /* 1px ki black outline */
+    color: transparent; /* Text ka color transparent yaani khali */
+  }
+  
+  /* === YAHAN SE NAYA CODE SHAMIL KIYA GAYA HAI === */
+  
+  /* 1. Keyframes banayein jo element ko 0 se 360 degree tak ghumayenge */
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  /* 2. Ek class banayein jo is animation ko istemal karegi */
+  .spinFast {
+    /* Animation ka naam 'spin', 4 second mein poora ho, lagataar chalta rahe */
+    animation: spin 4s linear infinite;
+  }

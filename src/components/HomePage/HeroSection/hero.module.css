@@ -1,0 +1,15 @@
+/* Make text wider horizontally and shorter vertically */
+.squashWide {
+    display: inline-block;
+    transform: scaleX(1.14) scaleY(0.86);
+    transform-origin: center;
+    will-change: transform;
+  }
+  
+  .squashWideHeavy {
+    display: inline-block;
+    transform: scaleX(1.22) scaleY(0.80);
+    transform-origin: center;
+    will-change: transform;
+  }
+  

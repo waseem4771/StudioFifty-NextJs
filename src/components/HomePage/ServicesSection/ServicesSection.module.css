@@ -1,0 +1,15 @@
+/* ServicesSection.module.css */
+
+/* "WHAT" heading ke liye outline style */
+.outlineText {
+    color: transparent;
+    -webkit-text-stroke: 1.5px #e0e0e0;
+    text-stroke: 1.5px #e0e0e0;
+  }
+  
+  /* Custom shape ke liye clip-path class */
+  .customClipPath {
+    clip-path: polygon(0 59%, 0 0, 100% 0, 100% 44%, 100% 68%, 100% 96%, 93% 68%, 93% 41%, 43% 40%, 21% 45%, 4% 46%);
+    /* Browser compatibility ke liye */
+    -webkit-clip-path: polygon(0 59%, 0 0, 100% 0, 100% 44%, 100% 68%, 100% 96%, 93% 68%, 93% 41%, 43% 40%, 21% 45%, 4% 46%);
+  }

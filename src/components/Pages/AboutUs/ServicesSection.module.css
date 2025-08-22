@@ -1,0 +1,50 @@
+/* Feature card ka main container */
+.serviceCard {
+    position: relative; /* Zaroori hai taaki number ko iske hisaab se position kar sakein */
+    padding: 1rem;
+  }
+  
+  /* Peeche waale bade number ka style */
+  .cardNumber {
+    position: absolute;
+    top: -2.5rem; /* Number ko thoda oopar se shuru karega */
+    left: 0;
+    font-size: 10rem; /* Bahut bada font size */
+    line-height: 1;
+    font-weight: 900; /* Extra bold */
+    color: #e5e7eb; /* Tailwind ka gray-200, bahut halka rang */
+    z-index: 0; /* Text ke peeche rakhega */
+    user-select: none; /* Text ko select hone se rokega */
+  }
+  
+  /* Card ka asli content jo number ke oopar aayega */
+  .cardContent {
+    position: relative;
+    z-index: 1; /* Number ke oopar rakhne ke liye */
+  }
+  
+  /* "Read More" link ka style */
+  .readMoreLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem; /* Text aur arrow ke beech mein space */
+    font-weight: 600; /* semi-bold */
+    transition: transform 0.3s ease;
+  }
+  
+  .readMoreLink:hover {
+    transform: translateX(4px); /* Hover par thoda sa right move karega */
+  }
+  
+  /* Neeche waale logos ke container ka style */
+  .logoContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #4b5563; /* Tailwind ka gray-600 */
+      transition: color 0.3s ease;
+  }
+  
+  .logoContainer:hover {
+      color: #000000; /* Hover par kaala rang */
+  }

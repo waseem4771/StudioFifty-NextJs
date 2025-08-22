@@ -1,0 +1,179 @@
+/* components/HeroGallery.module.css */
+
+.heroSection {
+  width: 100%;
+}
+.container {
+  width: 100%;
+  position: relative;
+}
+.imageViewer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 6.2;
+  overflow: hidden;
+  cursor: none;
+}
+.mainImage {
+  object-fit: cover;
+}
+.overlayText {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+.overlayText h1 {
+  color: white;
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  max-width: 60rem;
+  width: 100%;
+}
+.textLine {
+  display: block;
+}
+.thumbnailContainer {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0;
+  z-index: 10;
+  padding-right: 0.5rem;
+}
+.thumbnailGlass {
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(20px);
+  border-radius: 1.5rem;
+  padding: 1rem;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+.thumbnailList {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+  max-width: 70vw;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.thumbnailList::-webkit-scrollbar {
+  display: none;
+}
+.thumbnailButton {
+  position: relative;
+  flex-shrink: 0;
+  width: 12rem;
+  height: 7rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  border: none;
+  cursor: pointer;
+  outline: 4px solid transparent;
+  outline-offset: 2px;
+}
+.thumbnailImage {
+  object-fit: cover;
+}
+.selected {
+  outline-color: #111827;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0.5; }
+  to { opacity: 1; }
+}
+.fadeIn {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.customCursor {
+  position: fixed;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: transform 0.1s ease-out;
+}
+.arrowSvg {
+  width: 24px;
+  height: 24px;
+  color: white;
+}
+.rotatingText {
+  position: absolute;
+  width: 125%;
+  height: 125%;
+  animation: spin 10s linear infinite;
+  fill: white;
+}
+.rotatingText text {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* === BADLAAV: Mobile Responsive Styles === */
+@media (max-width: 768px) {
+  .customCursor {
+    display: none;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .imageViewer {
+    cursor: pointer;
+    aspect-ratio: 16 / 9;
+    border-radius: 1.5rem;
+  }
+
+  .overlayText {
+    padding: 1.5rem;
+  }
+  .overlayText h1 {
+    font-size: 2.25rem;
+  }
+
+  /* --- Thumbnails ke liye behtar mobile layout --- */
+  .thumbnailContainer {
+    position: relative; /* Absolute position se hatakar normal flow mein layein */
+    bottom: auto;
+    right: auto;
+    width: 100%;
+    margin-top: 1rem; /* Upar wali image se space dein */
+    padding-right: 0;
+  }
+
+  .thumbnailGlass {
+    background: transparent; /* Mobile par glass effect hatayein */
+    backdrop-filter: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  
+  .thumbnailList {
+    max-width: 100%; /* Poori width istemal karein */
+    justify-content: flex-start; /* Left se shuru karein */
+    padding-bottom: 1rem; /* Scrollbar ke liye neeche space */
+  }
+
+  .thumbnailButton {
+    width: 10rem;
+    height: 6rem;
+  }
+}

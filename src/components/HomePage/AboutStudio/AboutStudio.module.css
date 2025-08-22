@@ -1,0 +1,16 @@
+/* AboutStudio.module.css */
+
+/* == FIX: 'ABOUT OUR' text par patla sa kaala border (shadow) laga diya hai == */
+.outlineNum {
+    color: #d4d4d4; /* Text ka andar ka halka grey color */
+    text-shadow:
+      /* Chaaron taraf 1px ka kaala shadow, jo border jaisa dikhega */
+      1px 1px 0 #111,
+      -1px -1px 0 #111,
+      1px -1px 0 #111,
+      -1px 1px 0 #111,
+      1px 0px 0 #111,
+      -1px 0px 0 #111,
+      0px 1px 0 #111,
+      0px -1px 0 #111;
+}

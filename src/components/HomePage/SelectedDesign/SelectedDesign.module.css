@@ -1,0 +1,70 @@
+/* Keep if you still want to use the outlined style elsewhere */
+.outlineTitle {
+    color: transparent;
+    -webkit-text-stroke-width: 2.5px;
+    -webkit-text-stroke-color: #1a1a1a;
+    text-shadow:
+      1px 0 0 #1a1a1a,
+      -1px 0 0 #1a1a1a,
+      0 1px 0 #1a1a1a,
+      0 -1px 0 #1a1a1a,
+      1px 1px 0 #1a1a1a,
+      -1px -1px 0 #1a1a1a,
+      1px -1px 0 #1a1a1a,
+      -1px 1px 0 #1a1a1a;
+  }
+  
+  /* Animated striped gradient text like your snippet */
+  .gradText {
+    --stripe-size: 20px;
+    background: linear-gradient(
+      -45deg,
+      #4bc0c8 25%,
+      #feac5e 25%,
+      #feac5e 50%,
+      #4bc0c8 50%,
+      #4bc0c8 75%,
+      #feac5e 75%,
+      #feac5e
+    );
+    background-size: var(--stripe-size) var(--stripe-size);
+    background-position: 0 0;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: stripes 1s linear infinite;
+  }
+  
+  /* Glow text-shadow like your second snippet */
+  .glowShadow {
+    text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+  }
+  
+  /* White fill inside the glyphs, black stroke (outline) around the glyphs */
+  .outlineWhiteFillBlack {
+    /* White fill inside the glyphs */
+    color: #ffffff;
+  
+    /* Black stroke (outline) around the glyphs */
+    -webkit-text-stroke-width: 2.5px;
+    -webkit-text-stroke-color: #111111;
+  
+    /* Fallback for browsers without text-stroke */
+    text-shadow:
+      1px 0 0 #111111,
+      -1px 0 0 #111111,
+      0 1px 0 #111111,
+      0 -1px 0 #111111,
+      1px 1px 0 #111111,
+      -1px -1px 0 #111111,
+      1px -1px 0 #111111,
+      -1px 1px 0 #111111;
+  }
+  
+  @keyframes stripes {
+    100% {
+      background-position: var(--stripe-size) 0;
+    }
+  }
+  

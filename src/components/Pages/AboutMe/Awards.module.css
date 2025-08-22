@@ -1,0 +1,40 @@
+/* components/Awards.module.css */
+
+.textStroke {
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+  }
+  
+  /* ===== FINAL ANIMATION - FASTER SPEED ===== */
+  
+  .wobbleContainer {
+    /* Animation ko tez kar diya hai (10s -> 7s) */
+    animation: liquid-shape 7s ease-in-out infinite;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Keyframes wahi hain jo aapko pasand aaye thay (ziada extreme nahi) */
+  @keyframes liquid-shape {
+    0%, 100% {
+      border-radius: 42% 58% 63% 37% / 45% 45% 55% 55%;
+    }
+    14% {
+      border-radius: 37% 63% 51% 49% / 55% 58% 42% 45%;
+    }
+    28% {
+      border-radius: 54% 46% 38% 62% / 49% 60% 40% 51%;
+    }
+    42% {
+      border-radius: 61% 39% 55% 45% / 61% 38% 62% 39%;
+    }
+    56% {
+      border-radius: 61% 39% 67% 33% / 70% 50% 50% 30%;
+    }
+    70% {
+      border-radius: 50% 50% 34% 66% / 56% 68% 32% 44%;
+    }
+    84% {
+      border-radius: 46% 54% 50% 50% / 50% 52% 48% 50%;
+    }
+  }

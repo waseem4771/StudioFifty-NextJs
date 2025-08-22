@@ -1,0 +1,13 @@
+/* WorkProcess.module.css */
+
+/* Yeh class text ko white outline degi */
+.textStrokeWhite {
+    -webkit-text-stroke: 1px white;
+    color: transparent;
+  }
+  
+  /* Yeh class text ko gray outline degi */
+  .textStrokeGray {
+    -webkit-text-stroke: 1px #6b7280; /* Tailwind's text-gray-500 color */
+    color: transparent;
+  }

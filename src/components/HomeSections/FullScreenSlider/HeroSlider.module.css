@@ -1,0 +1,184 @@
+/* components/HeroSlider.module.css */
+
+.heroContainer {
+    height: 88vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #111;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    perspective: 1000px;
+}
+
+.slidesWrapper, .slide, .imageWrapper, .overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.slide {
+    visibility: hidden;
+    opacity: 0;
+}
+
+.imageWrapper {
+    overflow: hidden;
+}
+
+.slideImage {
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.75);
+    width: 100%;
+    height: 100%;
+}
+
+.overlay {
+    background: radial-gradient(circle, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.5) 100%);
+    z-index: 5;
+}
+
+.slideContent {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+.heading {
+    font-size: clamp(2rem, 8vw, 6rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1.1;
+    display: flex;
+    flex-direction: column;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.heading span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heading span:first-child {
+    font-size: 0.9em;
+}
+
+.heading .textLineTwo {
+    font-size: 0.75em;
+}
+
+.icon {
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(70%, -85%); 
+    width: clamp(2rem, 7vw, 5rem);
+    height: auto;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.7));
+}
+
+.controls {
+    position: absolute;
+    bottom: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    color: white;
+}
+
+.navButton {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.navButton:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.dots {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.4);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.dot:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    transform: scale(1.2);
+}
+
+.activeDot {
+    background-color: white;
+    transform: scale(1.3);
+}
+
+/* --- YAHAN SE MOBILE RESPONSIVE KA CODE SHURU HAI --- */
+@media (max-width: 768px) {
+    .heroContainer {
+        height: 90vh; /* Mobile par height thori behtar lagay gi */
+    }
+
+    .heading {
+        /* Mobile par font thora chota kar detay hain taake fit aye */
+        font-size: clamp(1.8rem, 10vw, 4rem);
+    }
+
+    .icon {
+        /* Icon ki position mobile ke hisab se adjust kar di hai */
+        transform: translate(25%, -35%);
+        width: clamp(2rem, 12vw, 3.5rem);
+    }
+
+    .controls {
+        /* Buttons ko mobile par neeche kar diya hai taake ungli se asani ho */
+        width: 95%;
+        bottom: 10%;
+    }
+
+    .navButton {
+        /* Buttons ke text aur padding ko chota kar diya hai */
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .dots {
+        gap: 0.5rem; /* Dots ke darmiyan gap kam kar diya hai */
+    }
+
+    .dot {
+        /* Dots ko chota kar diya hai */
+        width: 8px;
+        height: 8px;
+    }
+}

@@ -1,0 +1,6 @@
+/* Yeh class percentage numbers ko black outline degi aur andar se khali rakhegi */
+.textStroke {
+    -webkit-text-stroke: 1px #000; /* 1px ki black outline */
+    color: transparent; /* Text ka color transparent yaani khali */
+    font-family: Arial, sans-serif; /* Aap koi custom font bhi istemal kar sakte hain */
+  }

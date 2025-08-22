@@ -1,0 +1,26 @@
+/* components/FaqSection.module.css */
+
+.sidebarCard {
+    border: 1.5px solid #d1d1d1;
+    background-color: white;
+    /* CHANGE 5: Padding kam kar di hai taaki card chota ho jaye */
+    padding: 1.5rem; /* 24px */
+    border-radius: 1.25rem; /* 20px */
+}
+
+.discoverCard {
+    border: 1.5px solid #d1d1d1;
+    border-radius: 1.25rem; /* 20px */
+    overflow: hidden;
+}
+
+.answerWrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+}
+
+.answerWrapperOpen {
+    margin-top: 1rem;
+    max-height: 500px;
+}

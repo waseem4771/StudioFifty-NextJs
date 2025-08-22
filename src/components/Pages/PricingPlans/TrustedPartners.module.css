@@ -1,0 +1,14 @@
+/* components/TrustedPartners.module.css */
+
+.backgroundText {
+    position: absolute;
+    top: -5rem; 
+    left: -1rem;  
+    font-size: 12rem; 
+    font-weight: 900;
+    /* CHANGE: Color ko bilkul light, pure white kar diya hai */
+    color: #FFFFFF; 
+    line-height: 1;
+    user-select: none; 
+    z-index: 0;
+  }

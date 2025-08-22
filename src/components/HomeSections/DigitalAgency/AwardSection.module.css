@@ -1,0 +1,15 @@
+/* 1. Keyframes banayein jo element ko 0 se 360 degree tak ghumayenge */
+@keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  /* 2. Ek class banayein jo is animation ko istemal karegi */
+  .spinSlow {
+    /* Animation ka naam 'spin', 20 second mein poora ho, lagataar chalta rahe */
+    animation: spin 20s linear infinite;
+  }

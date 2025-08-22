@@ -1,0 +1,70 @@
+/* Create the swirl with a background SVG in a ::before pseudo-element.
+Works on both hover and active via [data-active="true"].
+*/
+.link {
+    position: relative;
+    isolation: isolate; /* keep ::before z-index behind text but above page bg */
+    --swirl-rotate: -17deg;        /* tilt to match reference */
+    --swirl-scale-rest: 0.95;      /* resting scale */
+    --swirl-scale-active: 1;       /* active/hover scale */
+    --swirl-width: 150%;           /* how wide around the text */
+    --swirl-height: 210%;          /* how tall around the text */
+    }
+    
+    /* The double-oval swirl background */
+    .link::before {
+    content: '';
+    position: absolute;
+    /* expand a bit around the word */
+    left: 50%;
+    top: 50%;
+    width: var(--swirl-width);
+    height: var(--swirl-height);
+    transform: translate(-50%, -50%) rotate(var(--swirl-rotate)) scale(var(--swirl-scale-rest));
+    opacity: 0;
+    pointer-events: none;
+    z-index: -1;
+    transition: opacity 180ms ease-out, transform 240ms ease;
+    
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    
+    /* Thinner, offset double-oval with a subtle bottom swoosh */
+    background-image: url("data:image/svg+xml;utf8,\
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60'>\
+    <!-- inner solid ellipse (slightly left-centered) -->\
+    <ellipse cx='56' cy='30' rx='49' ry='17' fill='none' stroke='white' stroke-width='1.1' stroke-linecap='round'/>\
+    <!-- outer dashed ellipse offset to right -->\
+    <ellipse cx='74' cy='30' rx='38' ry='23' fill='none' stroke='white' stroke-width='1.1' stroke-dasharray='3 3' stroke-linecap='round'/>\
+    <!-- subtle bottom swoosh crossing left-bottom -->\
+    <path d='M12 36 C 22 47, 44 50, 76 49' fill='none' stroke='white' stroke-width='1.0' stroke-linecap='round'/>\
+    </svg>");
+    }
+    
+    /* Show swirl on hover */
+    .link:hover::before {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(var(--swirl-rotate)) scale(var(--swirl-scale-active));
+    }
+    
+    /* Persist swirl on active route */
+    .link[data-active="true"]::before {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(var(--swirl-rotate)) scale(var(--swirl-scale-active));
+    }
+    
+    /* Keyboard focus also shows it */
+    .link:focus-visible::before {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(var(--swirl-rotate)) scale(var(--swirl-scale-active));
+    }
+    
+    /* Optional: slightly tighter hug on very short labels; tweak if needed */
+    @media (min-width: 1024px) {
+    .link {
+    --swirl-width: 145%;
+    --swirl-height: 205%;
+    }
+    }
+    

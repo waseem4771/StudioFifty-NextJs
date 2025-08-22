@@ -1,0 +1,61 @@
+/* components/ProjectCards.module.css */
+
+/* Yeh default browser scrollbar ko chupa dega */
+.noScroll::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Internet Explorer, Edge, and Firefox ke liye */
+  .noScroll {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  
+  /* --- Baaki styles jo aapke paas pehle se ho sakte hain --- */
+  
+  .badgeShadow {
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.08), 0 6px 12px -6px rgba(0, 0, 0, 0.12);
+  }
+  
+  .arrowShadow {
+      box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.08), 0 6px 12px -6px rgba(0, 0, 0, 0.12);
+  }
+  
+  .staggerIn {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+    animation: cardIn 560ms cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0s) forwards;
+  }
+  
+  @keyframes cardIn {
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  .imageCycle {
+    animation: imageIn 800ms ease var(--img-delay, 0s) backwards;
+  }
+  
+  @keyframes imageIn {
+    from {
+      opacity: 0;
+      transform: scale(1.05) translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  
+  /* Reduced motion (accessibility ke liye) */
+  @media (prefers-reduced-motion: reduce) {
+    .staggerIn,
+    .imageCycle {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+  }

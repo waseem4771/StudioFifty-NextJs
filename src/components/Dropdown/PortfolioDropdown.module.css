@@ -1,0 +1,41 @@
+/* src/components/Dropdown/PortfolioDropdown.module.css */
+
+/* --- Asterisk (*) Icon ki FINAL Animation --- */
+.asterisk {
+    /* Shuru mein GHAIB, CHOTA aur 90-DEGREE GHOOMA HUA rahega */
+    opacity: 0;
+    transform: scale(0.5) rotate(-90deg);
+    
+    /* Animation ko smooth banane ke liye */
+    transition-property: transform, opacity;
+    transition-duration: 250ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  /* JAB PARENT (.link-group) PAR HOVER HO, TO YEH APPLY HO */
+  :global(.link-group):hover .asterisk {
+    /* Hover par POORA size, SEEDHA aur VISIBLE ho jayega */
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+  
+  
+  /* --- Side Menu (Level 2) ka Logic --- */
+  .sideMenu {
+    position: absolute;
+    left: 100%;
+    top: -5px; 
+    margin-left: 0.5rem; 
+    
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-10px); 
+    transition: all 250ms ease-out;
+  }
+  
+  /* Jab .level1Item par hover ho, to uske andar ka .sideMenu dikhayein */
+  .level1Item:hover > .sideMenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+  }

@@ -1,0 +1,87 @@
+/* components/ScrollingGallery.module.css */
+
+.section {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background-color: #f0f2f5;
+}
+
+.galleryContainer {
+  display: flex;
+  width: max-content;
+  position: relative;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.spacerStart {
+  flex-shrink: 0;
+  width: 2rem;
+}
+
+.spacerEnd {
+  flex-shrink: 0;
+  width: calc(100vw - 25vw - 2rem);
+}
+
+.card {
+  position: relative;
+  flex-shrink: 0;
+  width: 25vw;
+  aspect-ratio: 3/4;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .section {
+    height: 80vh;
+  }
+  
+  .galleryContainer {
+    gap: 1rem;
+  }
+  
+  .spacerStart {
+    width: 1rem;
+  }
+  
+  .spacerEnd {
+    width: calc(100vw - 70vw - 1rem);
+  }
+  
+  .card {
+    width: 70vw;
+    aspect-ratio: 3/4;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .card {
+    width: 40vw;
+  }
+  
+  .spacerEnd {
+    width: calc(100vw - 40vw - 2rem);
+  }
+}

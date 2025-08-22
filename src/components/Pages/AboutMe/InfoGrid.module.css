@@ -1,0 +1,11 @@
+/* Bade, outlined number ke liye style */
+.outlineNumber {
+    color: transparent; /* Text ko andar se transparent banata hai */
+    -webkit-text-stroke-width: 2px; /* Stroke ki motai */
+    -webkit-text-stroke-color: black; /* Stroke ka rang */
+    text-stroke-width: 2px;
+    text-stroke-color: black;
+    font-size: 4rem; /* Font size (text-6xl) */
+    line-height: 1; /* Line height ko tight rakhta hai */
+    font-weight: 800; /* Extra-bold */
+  }
